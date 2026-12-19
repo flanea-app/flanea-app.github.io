@@ -30264,7 +30264,7 @@ s=s==null?null:s.h(0,b)
 if(s==null)s=B.vH.h(0,b)
 return s==null?b:s},
 aWi(a){var s,r=A.aqC(a)
-if(r==null||r.gmj()!=="flanea-app.github.io")return null
+if(r==null||!["flanea-app.github.io","flanea.fr","www.flanea.fr"].includes(r.gmj()))return null
 if(!B.c.bm(r.gcP(),"/lieux/lieu/"))return null
 s=B.c.lt(B.c.lt(B.c.bZ(r.gcP(),12),A.cy("/$",!1),""),A.cy("\\.html$",!1),"")
 if(s.length===0||!$.DA.ai(s))return null
